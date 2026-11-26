@@ -8,8 +8,6 @@ authors = [
 ]
 requires-python = ">=3.12.9"
 dependencies = [
-    "google>=3.0.0",
-    "google-cloud>=0.34.0",
     "google-cloud-bigquery>=3.47.0",
     "matplotlib>=3.11.2",
     "pandas<3",
