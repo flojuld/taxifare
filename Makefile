@@ -1,5 +1,16 @@
 docker_build:
 	docker build -t ${IMAGE_DOCKER_NAME} .
 
+docker_build_artifact:
+	docker build -t ${GAR_IMAGE_NAME}:prod .
+
 docker_run:
 	docker run -p 8111:8000 ${IMAGE_DOCKER_NAME}
+
+docker_push:
+	docker push ${GAR_IMAGE_NAME}:prod
+
+ggc_deploy:
+	gcloud run deploy \
+		--image ${GAR_IMAGE_NAME}:prod \
+		--region ${GCP_REGION}
