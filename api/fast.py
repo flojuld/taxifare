@@ -7,6 +7,7 @@ import pandas as pd
 from fastapi import FastAPI
 
 ## uncomment the line when code is factorized
+
 # from src.taxifare.predict import load_model, predict_result
 
 
